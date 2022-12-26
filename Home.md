@@ -1,1 +1,1 @@
-Welcome to the TavernAI wiki!
+How to install
