@@ -36,5 +36,6 @@ If you get some generated text it means all work right. This should be done in t
 <img src="img/11.png" /><br>
 ### 16. Add copied KoboldAI url here and click "Connect"
 <img src="img/12.png" /><br>
-### 17. If a green indicator appears, then the connection was successful, now you can choose a character and try to write something to him
+### 17. If a green indicator appears, then the connection was successful, change "Preset settings" on Lancer-OPT-2.7B-Erebus
 <img src="img/13.png" /><br>
+### Final. Now you can choose a character and try to write something to him
