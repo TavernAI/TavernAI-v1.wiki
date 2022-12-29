@@ -1,4 +1,4 @@
-# How to install TaverAI and connect to Colab models Step-by-Step
+# How to install TaverAI and connect to Colab model Step-by-Step
 ### 1.Dowonload Node.js
 For Win x64 https://nodejs.org/download/release/v19.1.0/node-v19.1.0-x64.msi<br>
 For other systems https://nodejs.org/download/release/v19.1.0/
@@ -16,7 +16,7 @@ When we see this line it means that the TavernAI is running. Open http://127.0.0
 
 ### 7. Go to GPU Colab
 GPU Colab: https://colab.research.google.com/github/koboldai/KoboldAI-Client/blob/main/colab/GPU.ipynb<br>
-<i>(Keep in mind that GPU models are very weak and here they are used as an example, because they can be launched immediately without a queue. Stronger models use TPU cores and are located here https://colab.research.google.com/github/koboldai/KoboldAI-Client/blob/main/colab/GPU.ipynb)</i>
+<i>(Keep in mind that GPU models are very weak and here they are used as an example, because they can be launched immediately without a queue. Stronger models use TPU cores and are located here https://colab.research.google.com/github/koboldai/KoboldAI-Client/blob/main/colab/TPU.ipynb)</i>
 ### 8. Scroll down and click selector
 <img src="img/4.png" /><br>
 ### 9. Select Erebus 2.7B
