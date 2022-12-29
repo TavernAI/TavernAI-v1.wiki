@@ -1,4 +1,4 @@
-# How to install TaverAI and connect to Colab model Step-by-Step
+# How to install TaverAI and connect to Colab model Step-by-Step (on the example of windows 7/10)
 ### 1.Dowonload Node.js
 For Win x64 https://nodejs.org/download/release/v19.1.0/node-v19.1.0-x64.msi<br>
 For other systems https://nodejs.org/download/release/v19.1.0/
