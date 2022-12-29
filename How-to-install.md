@@ -15,7 +15,7 @@ When we see this line it means that the TavernAI is running. Open http://127.0.0
 <img src="img/3.png" /><br>
 
 ### 7. Go to GPU Colab
-GPU Colab: https://colab.research.google.com/github/koboldai/KoboldAI-Client/blob/main/colab/GPU.ipynb<br>
+GPU Colab: https://colab.research.google.com/github/koboldai/KoboldAI-Client/blob/main/colab/GPU.ipynb<br><br>
 <i>(Keep in mind that GPU models are very weak and here they are used as an example, because they can be launched immediately without a queue. Stronger models use TPU cores and are located here https://colab.research.google.com/github/koboldai/KoboldAI-Client/blob/main/colab/TPU.ipynb)</i>
 ### 8. Scroll down and click selector
 <img src="img/4.png" /><br>
