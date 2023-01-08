@@ -38,4 +38,6 @@ If you get some generated text it means all work right. This should be done in t
 <img src="img/12.png" /><br>
 ### 17. If a green indicator appears, then the connection was successful, change "Preset settings" on Lancer-OPT-2.7B-Erebus
 <img src="img/13.png" /><br>
-### Final. Now you can choose a character and try to write something to him
+### Now you can choose a character and try to write something to him
+
+If KoboldAI run locally, then the actions are the same: just add the url link where the kobold is running in the api url pole.
