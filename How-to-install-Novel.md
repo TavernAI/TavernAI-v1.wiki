@@ -21,10 +21,10 @@ When we see this line it means that the TavernAI is running. Open http://127.0.0
 3. Open the Network Tools on your web browser. (For Chrome or Firefox, you do this by pressing Ctrl+Shift+I, then switching to the Network tab.)
 
 4. Generate something. You should see two requests to api.novelai.net/ai/generate-stream, which might look something like this:</p>
-<img src="img/1_novel.png">
+<img src="img/1_novel.png"><br>
 5. Select the second request, then in the Headers tab of the inspection panel, scroll down to the very bottom. Look for a header called Authorization:<br>
 <img src="img/2_novel.png"><br>
-The long string (after "Bearer", not including it) is your API key.
+The long string (after "Bearer", not including it) is your API key.<br>
 ### 14. Go to TavernAI and open right menu
 <img src="img/10.png" /><br>
 ### 15. Click "Settings"
