@@ -1,7 +1,7 @@
 # How to install TaverAI and connect to NovelAI Step-by-Step (on the example of windows 7/10)
 ### 1.Dowonload Node.js
-For Win x64 https://nodejs.org/download/release/v19.1.0/node-v19.1.0-x64.msi 
-(For others https://nodejs.org/download/release/v19.1.0/)
+For Win x64 [Download Node.js](https://nodejs.org/download/release/v19.1.0/node-v19.1.0-x64.msi) <br>
+[For other systems](https://nodejs.org/download/release/v19.1.0/)
 ### 2. Run the file as an administrator
 
 ### 3. Press "Next" all time, all options are by default. Waiting for the installation to finish
