@@ -10,7 +10,7 @@ For Win x64 [Download Node.js](https://nodejs.org/download/release/v19.1.0/node-
 https://github.com/TavernAI/TavernAI/archive/refs/heads/main.zip
 ### 5. Go to root folder and run "Start.bat"
 <img src="img/2.png" /><br>
-### 6. Wait 1-20 sec
+### 6. Wait 1-20 sec, at the first launch, some modules will be installed
 When we see this line it means that the TavernAI is running. Open http://127.0.01:8000<br>
 <img src="img/3.png" /><br>
 
